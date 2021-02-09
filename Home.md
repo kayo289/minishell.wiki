@@ -1,0 +1,4 @@
+Welcome to the minishell wiki!
+
+参考リンク 
+* https://brennan.io/2015/01/16/write-a-shell-in-c/ 
