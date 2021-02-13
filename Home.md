@@ -5,4 +5,5 @@
 
 参考リンク 
 * https://brennan.io/2015/01/16/write-a-shell-in-c/ 
-* https://www.slideshare.net/yusukesangenya/ss-135407412
+* https://www.slideshare.net/yusukesangenya/ss-135407412 
+* https://diary.shuichi.tech/entry/2017/03/31/225633 
